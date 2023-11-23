@@ -7,4 +7,5 @@ Week 1:
 
 Week 2:
 Ik heb elke keer dat ik aan de taak heb gewerkt, kort maar krachtig opgeschreven wat ik heb gedaan. Met linkjes naar de code en afbeeldingen van het progress.
+
 Zie: https://github.com/rutgerkock/look-and-feel-custom-properties/wiki/look%E2%80%90and%E2%80%90feel%E2%80%90custom%E2%80%90properties
