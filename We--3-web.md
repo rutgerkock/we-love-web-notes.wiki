@@ -97,3 +97,4 @@ Vragen:
     - Tokens zetten we in JSON
         - JSON kan overal gebruikt worden (Figma, CSS, enz.)
         - Nu in Style Dictionary -> Wordt nieuwe manier ontwikkeld
+        - Voorbeeld: Figma -> GitHub -> Style Dictionary (designer past iets aan in Figma, dat gaat naar GitHub, wat in JSON de Style Dictionary aanpast)
