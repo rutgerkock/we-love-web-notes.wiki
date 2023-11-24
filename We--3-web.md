@@ -94,3 +94,6 @@ Vragen:
             - In plaats van background color: #FFFFFF -> .invalid.border-color
             - #FA5757 -> Color.red.500 -> feedback.invalid.color -> textbox.invalid.border-color
             - Denk aan: achtergrondkleur van een button, border kleur van een textbox, tekstkleur van een card
+    - Tokens zetten we in JSON
+        - JSON kan overal gebruikt worden (Figma, CSS, enz.)
+        - Nu in Style Dictionary -> Wordt nieuwe manier ontwikkeld
