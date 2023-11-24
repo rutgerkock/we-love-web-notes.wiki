@@ -100,3 +100,12 @@ Vragen:
         - Voorbeeld: Figma -> GitHub -> Style Dictionary (designer past iets aan in Figma, dat gaat naar GitHub, wat in JSON de Style Dictionary aanpast)
         - Design tokens als API!
         - Properietary uitgesloten met EUPL licentie (Je mag alles bekijken, niet alles gebruiken)
+
+- Webcompontens
+    - Super handig, complexe componenten hergebruiken
+    - Webstandaard in ontwikkeling
+    - Toegankelijke componenten, na gebruikersonderzoek bijv. alleen component aanpassen, niet complexe HTML.
+
+- Toegankelijkheid
+    - Testing Library
+    - Accessibility tree testing met @Testing-library/jest-dom
