@@ -38,5 +38,5 @@ Vragen:
     - Componentenbibliotheek voor ontwikkelaars
     - Richtlijnen teksten en microcopy
     - Gedeelde inzichten uit gebruiksonderzoeken
-    - Zie: https://sonamalearning.design/
-    -      https://lion-web.netlify.net
+    - Zie: https://sonamalearning.design
+    - Zie: https://lion-web.netlify.net
