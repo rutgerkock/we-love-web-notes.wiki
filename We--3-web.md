@@ -109,3 +109,5 @@ Vragen:
 - Toegankelijkheid
     - Testing Library
     - Accessibility tree testing met @Testing-library/jest-dom
+    - Forced colors mode -> CSS system colours -> testen in storybooks
+    - Lokalisatie -> Google translate -> Logical CSS properties (Left to right/Right to left) (Geen left/right/top/bottom)
