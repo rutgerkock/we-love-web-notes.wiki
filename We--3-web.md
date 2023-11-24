@@ -32,3 +32,11 @@ Vragen:
 
 
 ## Yolijn van der Kolk
+- NL Design System
+- Wat is een Design System?
+    - Design kit voor UX-ontwerpers
+    - Componentenbibliotheek voor ontwikkelaars
+    - Richtlijnen teksten en microcopy
+    - Gedeelde inzichten uit gebruiksonderzoeken
+    - Zie: https://sonamalearning.design/
+    -      https://lion-web.netlify.net
