@@ -29,3 +29,6 @@ Vragen:
 - Beschrijving eronder? -> alt overbodig -> afbeelding decoratief
 - Werkt 2 kanten op, toegankelijkheid zorgt ervoor dat het ook duidelijker is voor mensen zonder beperking, en Google begrijpt je pagina beter “SEO?
 - Gebruik duidelijke teksten ivm Analfabetisme, icoontjes ook grote plus
+
+
+## Yolijn van der Kolk
