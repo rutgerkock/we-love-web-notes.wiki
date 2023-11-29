@@ -12,3 +12,6 @@ Week 2:
 Ik heb elke keer dat ik aan de taak heb gewerkt, kort maar krachtig opgeschreven wat ik heb gedaan. Met linkjes naar de code en afbeeldingen van het progress. Ging stuk beter dan vorige sprint, heb het best goed bijgehouden.
 
 Zie: https://github.com/rutgerkock/look-and-feel-custom-properties/wiki/look%E2%80%90and%E2%80%90feel%E2%80%90custom%E2%80%90properties
+
+Week 3:
+Ik heb tijdens het werken aan de deeltaak look-and-feel-corporate-identity om de dag (ma-wo-vrij) elke keer in een notitie documentje opgeschreven wat ik die dag heb gedaan, en aan het eind van de week deze dingen gecombineerd met die van vorige weken. Ik moet dit wel in de wiki gaan doen, maar het wordt in ieder geval bijgehouden. 
